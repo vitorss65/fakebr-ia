@@ -1,0 +1,12 @@
+# Ambientes Virtuais
+venv/
+.venv/
+env/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Removendo os Modelos pesados
+*.pkl
+models/

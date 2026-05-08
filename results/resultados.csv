@@ -1,0 +1,7 @@
+﻿acuracia,precisao,recall,f1_score,tempo_segundos,modelo,vetorizador,tamanho_kb
+0.8626,0.9397,0.7753,0.8494,13.61,Naive_Bayes,BoW_unigrama,1563.1
+0.965,0.9535,0.9778,0.9655,17.32,Regressao_Logistica,BoW_unigrama,391.33
+0.9335,0.9053,0.9683,0.9357,1295.02,MLP,BoW_unigrama,156263.93
+0.6869,0.9872,0.3786,0.5466,19.11,Naive_Bayes,TF-IDF_unigrama,1563.1
+0.9538,0.9432,0.9658,0.9543,20.69,Regressao_Logistica,TF-IDF_unigrama,391.33
+0.9564,0.9657,0.9464,0.9559,2051.31,MLP,TF-IDF_unigrama,156264.22

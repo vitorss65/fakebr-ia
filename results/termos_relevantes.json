@@ -1,0 +1,138 @@
+{
+  "Naive_Bayes_BoW_unigrama": {
+    "fake": [
+      "nao",
+      "lula",
+      "disse",
+      "dilma",
+      "presidente",
+      "tambem",
+      "ja",
+      "brasil",
+      "sao",
+      "pais"
+    ],
+    "true": [
+      "nao",
+      "sao",
+      "tambem",
+      "presidente",
+      "lula",
+      "anos",
+      "sobre",
+      "disse",
+      "ja",
+      "federal"
+    ]
+  },
+  "Regressao_Logistica_BoW_unigrama": {
+    "fake": [
+      "atraves",
+      "friboi",
+      "folha",
+      "reais",
+      "seguinte",
+      "horas",
+      "dilma",
+      "hoje",
+      "revista",
+      "fato"
+    ],
+    "true": [
+      "nesta",
+      "furacao",
+      "segundo",
+      "desta",
+      "siga",
+      "sabado",
+      "rastro",
+      "caribe",
+      "real",
+      "destruicao"
+    ]
+  },
+  "MLP_BoW_unigrama": {
+    "fake": [
+      "urgente",
+      "negados",
+      "invadem",
+      "uol",
+      "siga",
+      "atraves",
+      "nesta",
+      "parcialmente",
+      "elogia",
+      "vazou"
+    ],
+    "true": [],
+    "aviso": "MLP tem interpretabilidade limitada. Termos extraídos são uma aproximação pelos pesos da primeira camada."
+  },
+  "Naive_Bayes_TF-IDF_unigrama": {
+    "fake": [
+      "lula",
+      "nao",
+      "dilma",
+      "disse",
+      "presidente",
+      "temer",
+      "moro",
+      "brasil",
+      "pais",
+      "governo"
+    ],
+    "true": [
+      "nao",
+      "lula",
+      "presidente",
+      "temer",
+      "federal",
+      "sao",
+      "governo",
+      "anos",
+      "disse",
+      "tambem"
+    ]
+  },
+  "Regressao_Logistica_TF-IDF_unigrama": {
+    "fake": [
+      "dilma",
+      "podera",
+      "atraves",
+      "lula",
+      "moro",
+      "petista",
+      "video",
+      "sergio",
+      "materia",
+      "reais"
+    ],
+    "true": [
+      "segundo",
+      "nesta",
+      "nao",
+      "afirmou",
+      "sobre",
+      "ano",
+      "anos",
+      "sao",
+      "ainda",
+      "tambem"
+    ]
+  },
+  "MLP_TF-IDF_unigrama": {
+    "fake": [
+      "nesta",
+      "afirmou",
+      "segundo",
+      "hoje",
+      "quarta",
+      "atraves",
+      "desta",
+      "terca",
+      "falou",
+      "domiciliar"
+    ],
+    "true": [],
+    "aviso": "MLP tem interpretabilidade limitada. Termos extraídos são uma aproximação pelos pesos da primeira camada."
+  }
+}
